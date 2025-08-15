@@ -1,0 +1,54 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: url('water.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+/* Translucent text box */
+.text-box {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 2rem;
+    line-height: 1.8;
+    text-align: left;
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.text-box:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Paragraph spacing */
+p {
+    margin-bottom: 1rem;
+}
